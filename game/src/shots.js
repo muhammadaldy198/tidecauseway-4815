@@ -39,7 +39,8 @@ export function poseShot(state, shot) {
     place(state, 5, base - 3200, 0.35, 'shield');
     place(state, 6, base - 5400, -0.3, null);
     place(state, 7, base - 7800, 0.55, null);
-    state.banner = '';
+    state.banner = 'THE TIDE IS THE TRACK';
+    state.bannerTime = 2;
     state.message = 'ORANGE DRIFT — RELEASE!';
     state.messageTime = 0; // drift meter carries this read
     rankRacers(state);

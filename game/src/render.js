@@ -601,6 +601,10 @@ export function drawHud(ctx, state) {
     ctx.strokeText(state.banner, VIEW_W / 2, 196);
     ctx.fillStyle = '#ffd166';
     ctx.fillText(state.banner, VIEW_W / 2, 196);
+    panel(ctx, VIEW_W / 2 - 340, 212, 680, 46, 0.78);
+    ctx.fillStyle = '#ffffff';
+    ctx.font = '900 27px system-ui, sans-serif';
+    ctx.fillText('8 KARTS · 3 LAPS · 7 ITEM ROWS · 3 DRIFT TIERS', VIEW_W / 2, 244);
   }
   if (state.messageTime > 0) {
     panel(ctx, VIEW_W / 2 - 240, 216, 480, 52, 0.72);
@@ -667,9 +671,13 @@ function drawTitle(ctx, state, timeMs) {
   ctx.fillText('SALTLINE GP', VIEW_W / 2, 252);
   ctx.font = '900 34px system-ui, sans-serif';
   ctx.lineWidth = 8;
-  ctx.strokeText('8 karts · 3 laps · drift the tide gates', VIEW_W / 2, 306);
+  ctx.strokeText('THE TIDE IS THE TRACK', VIEW_W / 2, 306);
   ctx.fillStyle = '#ffffff';
-  ctx.fillText('8 karts · 3 laps · drift the tide gates', VIEW_W / 2, 306);
+  ctx.fillText('THE TIDE IS THE TRACK', VIEW_W / 2, 306);
+  ctx.font = '900 30px system-ui, sans-serif';
+  ctx.strokeText('8 KARTS · 3 LAPS · 7 ITEM ROWS · 3 DRIFT TIERS', VIEW_W / 2, 352);
+  ctx.fillStyle = '#bae6fd';
+  ctx.fillText('8 KARTS · 3 LAPS · 7 ITEM ROWS · 3 DRIFT TIERS', VIEW_W / 2, 352);
   panel(ctx, VIEW_W / 2 - 430, 548, 860, 150, 0.86);
   ctx.fillStyle = '#ffffff'; ctx.font = '800 27px system-ui, sans-serif';
   ctx.fillText('↑ drive   ← → steer   SPACE drift   E item   ↓ brake', VIEW_W / 2, 596);
